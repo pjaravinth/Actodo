@@ -6,7 +6,7 @@ function Todoitem(props)
     function HandleDelete(deleteid)
     {
         var temparr = activityArr.filter(function(item){
-            if(item.id == deleteid)
+            if(item.id === deleteid)
             {
                 return false
             }
